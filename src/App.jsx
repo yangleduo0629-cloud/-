@@ -255,14 +255,6 @@ function buildHomeActivityFeed(articleFeed) {
     to: '/guestbook',
   })
 
-  activities.push({
-    type: '自动部署',
-    title: '改仓库内容后会自动更新',
-    desc: 'Markdown、图片、RSS 和内容索引都会跟着构建一起刷新。',
-    meta: 'GitHub Pages',
-    to: '/publish',
-  })
-
   return activities.slice(0, 4)
 }
 
